@@ -1,0 +1,3 @@
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+MongoDB connection error (running without DB): connect ECONNREFUSED 127.0.0.1:27017
+Backend running in fallback mode on port 5000
